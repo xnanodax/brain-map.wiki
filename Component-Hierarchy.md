@@ -6,7 +6,9 @@ Map out your React Routes with their respective components and paths.
 
 See the sample for an example of this.
 
-**App**
-* Header (Logo, Demo, Sign Up, Log In)
-* Body
-* Footer (Social Media Buttons, Copyrights)
+###Functional Component Hierarchy###
+* Root
+** App
+*** Header (Logo, Demo, Sign Up, Log In)
+*** Body
+*** Footer (Social Media Buttons, Copyrights)
