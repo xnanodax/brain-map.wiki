@@ -8,7 +8,7 @@ See the sample for an example of this.
 
 ###Functional Component Hierarchy###
 * Root
-* * App
-* * * Header (Logo, Demo, Sign Up, Log In)
-* * * Body
-* * * Footer (Social Media Buttons, Copyrights)
+ * App
+  * Header (Logo, Demo, Sign Up, Log In)
+  * Body
+  * Footer (Social Media Buttons, Copyrights)
