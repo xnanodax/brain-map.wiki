@@ -18,3 +18,10 @@ See the sample for an example of this.
     * Components
         * `SessionButtonsContainer` + `SessionButtons`
         * State: `state`
+
+# Session
+* `Session`
+    * Components
+        * `SessionFormContainer` + `SessionForm`
+        * Route: `/#/login` and `/#/signup`
+        * State: `errors.login
