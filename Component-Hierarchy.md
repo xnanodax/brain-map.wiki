@@ -16,7 +16,7 @@ See the sample for an example of this.
 ## Navbar
 * `NavBar`
     * Components
-        * `SessionButtonsContainer` + + `SessionButtons` (Logo, Demo, Sign Up, Log In)
+        * `SessionButtonsContainer` + `SessionButtons` (Logo, Demo, Sign Up, Log In)
         * State: `state`
 
 ## Session Form
