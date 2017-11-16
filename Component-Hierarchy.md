@@ -25,3 +25,12 @@ See the sample for an example of this.
         * `SessionFormContainer` + `SessionForm`
         * Route: `/#/login` and `/#/signup`
         * State: `errors.login`
+
+## CardSearch
+* `CardSearch`
+   * Components
+      * `CardSearchIndexContainer` + `CardSearchIndex`
+      * Route: `/#/`
+      * State: `ui`
+Card SearchIndexItem
+State: none (will be made with separate ajax)
