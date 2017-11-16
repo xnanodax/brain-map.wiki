@@ -5,3 +5,8 @@ Discuss how you will nest your components. If components will need containers, i
 Map out your React Routes with their respective components and paths.
 
 See the sample for an example of this.
+
+**App**
+* Header (Logo, Demo, Sign Up, Log In)
+* Body
+* Footer (Social Media Buttons, Copyrights)
