@@ -26,11 +26,11 @@ See the sample for an example of this.
         * Route: `/#/login` and `/#/signup`
         * State: `errors.login`
 
-## CardSearch
-* `CardSearch`
+## DeckSearch
+* `DeckSearch`
    * Components
-      * `CardSearchIndexContainer` + `CardSearchIndex`
+      * `DeckSearchIndexContainer` + `DeckSearchIndex`
       * Route: `/#/`
       * State: `ui`
-Card SearchIndexItem
+DeckSearchIndexItem
 State: none (will be made with separate ajax)
