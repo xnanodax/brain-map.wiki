@@ -13,13 +13,13 @@ See the sample for an example of this.
         * `Body`
         * `Footer` (Social Media Buttons, Copyrights)
 
-# Navbar
+## Navbar
 * `NavBar`
     * Components
         * `SessionButtonsContainer` + + `SessionButtons` (Logo, Demo, Sign Up, Log In)
         * State: `state`
 
-# Session
+## Session
 * `Session`
     * Components
         * `SessionFormContainer` + `SessionForm`
