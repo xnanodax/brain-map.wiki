@@ -19,6 +19,10 @@ See the sample for an example of this.
         * `SessionButtonsContainer` + + `SessionButtons` (Logo, Demo, Sign Up, Log In)
         * State: `state`
 
+## Session Form
+* `SessionFormContainer`
+    * `SessionForm`
+
 ## Session
 * `Session`
     * Components
@@ -34,3 +38,8 @@ See the sample for an example of this.
       * State: `ui`
 DeckSearchIndexItem
 State: none (will be made with separate ajax)
+
+## UserSearch
+* UserSearchIndexContainer
+    * UserSearchIndex
+        * UserSearchIndexItem
