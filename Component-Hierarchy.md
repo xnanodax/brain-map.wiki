@@ -30,6 +30,11 @@ See the sample for an example of this.
         * Route: `/#/login` and `/#/signup`
         * State: `errors.login`
 
+## Dashboard / Profile
+* `CardIndexContainer` / `ProfileIndexContainer`
+    * `CardIndex` (can be reused!)
+        * `CardIndexItem`
+
 ## Card Form
 * `CardFormContainer`
     * `CardForm`
