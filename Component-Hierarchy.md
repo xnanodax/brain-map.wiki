@@ -24,4 +24,4 @@ See the sample for an example of this.
     * Components
         * `SessionFormContainer` + `SessionForm`
         * Route: `/#/login` and `/#/signup`
-        * State: `errors.login
+        * State: `errors.login`
