@@ -9,14 +9,14 @@ See the sample for an example of this.
 # Functional Component Hierarchy
 * `Root`
     * `App`
-        * `NavBar` (Logo, Demo, Sign Up, Log In)
+        * `NavBar`
         * `Body`
         * `Footer` (Social Media Buttons, Copyrights)
 
 # Navbar
 * `NavBar`
     * Components
-        * `SessionButtonsContainer` + `SessionButtons`
+        * `SessionButtonsContainer` + + `SessionButtons` (Logo, Demo, Sign Up, Log In)
         * State: `state`
 
 # Session
