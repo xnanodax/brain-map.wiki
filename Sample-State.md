@@ -3,6 +3,12 @@ Create a basic illustration of your state shape. Think about what information yo
 ```
 {
   entities: {
+    decks: {
+        id: 1,
+        title: "Ruby"
+        author_id: 11,
+        likes: 12
+      }
     cards: {
       1: {
         id: 1,
@@ -10,7 +16,7 @@ Create a basic illustration of your state shape. Think about what information yo
         body: "displayed on background of the card",
         author_id: 11,
         deck_id: 1,
-        likes: 12,
+
 
         // current_user_flag allows us to know if current user has flagged this card for further review
         current_user_flag: false
