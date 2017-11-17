@@ -18,7 +18,7 @@
 * `POST /api/users` - sign up
 
 ### cards
-
+//do i embed card api info?
 * `GET /api/card` - returns relevant card (filtered by data/params)
 * `GET /api/card/:cardId` - returns card
 * `POST /api/card/:cardId` - creates a card
