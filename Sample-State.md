@@ -8,7 +8,7 @@ Create a basic illustration of your state shape. Think about what information yo
         id: 1,
         title: "How to get into a/A",
         author_id: 1,
-        tags_id: 1
+        tags_ids: [1, 2]
       }
     },
     cards: {
