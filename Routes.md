@@ -33,7 +33,7 @@
 * `PATCH /api/card/:cardId` - edit a card
 * `DELETE /api/card/:cardId` - remove a card
 
-### likes
+### tags
 
-* `POST /api/likes` - like a deck
-* `DELETE /api/likes` - unlike a deck
+* `POST /api/tag` - add a tag
+* `DELETE /api/tag` - delete a tag
