@@ -16,7 +16,7 @@
 | id           | integer   | not null, primary key          |
 | title        | string    | not null, indexed              |
 | author_id    | integer   | not null, indexed, foreign key |
-| tag_id       | integer   | not null, indexed, foreign key |
+| tag_ids      | integer   | not null, indexed, foreign key | //this will be an array of tag ids
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
