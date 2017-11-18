@@ -4,30 +4,40 @@ Create a basic illustration of your state shape. Think about what information yo
 {
   entities: {
     decks: {
+      1: {
         id: 1,
-        title: "Ruby"
-        author_id: 11,
-        likes: 12
+        title: "How to get into a/A",
+        author_id: 1,
+        tags_id: 1
       }
+    },
     cards: {
       1: {
         id: 1,
-        keyword: "displayed on front of the card"
-        body: "displayed on background of the card",
-        author_id: 11,
+        keyword: ".uniq"
+        body: "Returns a new array by removing duplicate values in self",
+        author_id: 1,
         deck_id: 1,
-
-
-        // current_user_flag allows us to know if current user has flagged this card for further review
-        current_user_flag: false
-
-        // current_user_deflat allows us to know if current user as mastered this card and no longer wants to see it as often
-        current_user_deflag: false
+        user_rating: 1,
+         },
+      2: {
+        id: 2,
+        keyword: ".select"
+        body: "Returns a new array containing all elements of ary for which the given block returns a true value.",
+        author_id: 1,
+        deck_id: 1,
+        user_rating: nil, //or null?
+      }
+    },
+    tags: {
+      1: {
+        id: 1,
+        tag: "software development"
       }
     },
     users: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         username: "blue_macaw",
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
       }
@@ -38,7 +48,8 @@ Create a basic illustration of your state shape. Think about what information yo
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    cardForm: ["Chirp body cannot be blank"],
+    deckForm: ["deck body cannot be blank"],
+    cardForm: ["card body cannot be blank"],
   },
   session: {
     id: 57,
