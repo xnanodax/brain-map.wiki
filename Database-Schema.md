@@ -1,7 +1,4 @@
-Link to a document outlining the database schema for your app. Build up the schema by walking through your app's wireframes. Think carefully about what data will be needed for each view and the best way to store that data. Make note of any database-level validations and foreign key relationships.
-
 ### `users`
-
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -12,3 +9,39 @@ Link to a document outlining the database schema for your app. Build up the sche
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+### `decks`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| title        | string    | not null, indexed              |
+| author_id    | integer   | not null, indexed, foreign key |
+| tag_id       | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* `author_id` references `users`
+* `tag_id` references `tag`
+
+### `cards`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| keyword     | string    | not null                       |
+| body        | text      | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| deck_id     | integer   | not null, indexed, foreign key |
+| user_rating | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `author_id` references `users`
+* `deck_id` references `tag`
+
+### `tags`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
