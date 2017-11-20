@@ -53,7 +53,7 @@ DeckSearchIndexItem
 State: none (will be made with separate ajax)
 
 ## UserSearch
-* UserSearchIndexContainer
-    * UserSearchIndex
-        * UserSearchIndexItem
+* `UserSearchIndexContainer`
+    * `UserSearchIndex`
+        * `UserSearchIndexItem`
 
