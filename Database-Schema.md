@@ -55,5 +55,5 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-* `post_id` references `post`
 * `deck_id` references `deck`
+* `tag_id` references `tag`
