@@ -1,5 +1,14 @@
-Annotate your wireframes. Which React component corresponds to each element? Keep grids in mind while roughly drafting your layout.
+# Session Form
+<img src="https://github.com/xnanodax/fullStack_brainScape/blob/master/wireframes/Session%20Form.png?raw=true">
 
-Each wireframe should be a basic representation of the layout and information presented in a view. Since you will certainly use nested React components, clearly indicate the hierarchy in your wireframes. We should be able to see every view of your website using your wireframes, and how each view is reached.
+# Dashboard Profile
+<img src="https://github.com/xnanodax/fullStack_brainScape/blob/master/wireframes/Dashboard_Profile.png?raw=true">
 
-NB: Your wireframes will be viewed not only by yourself and the App Academy staff, but potentially future employers. If you are going to use pen and paper, it should look great. Otherwise, we recommend draw.io.
+# Deck Form
+<img src="https://github.com/xnanodax/fullStack_brainScape/blob/master/wireframes/Deck%20Form.png?raw=true">
+
+# Card Show
+<img src="https://github.com/xnanodax/fullStack_brainScape/blob/master/wireframes/Card%20Show.png?raw=true">
+
+# Card Form/View
+<img src="https://github.com/xnanodax/fullStack_brainScape/blob/master/wireframes/Card%20Form.png?raw=true">
