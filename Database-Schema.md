@@ -16,12 +16,10 @@
 | id           | integer   | not null, primary key          |
 | title        | string    | not null, indexed              |
 | author_id    | integer   | not null, indexed, foreign key |
-| tag_ids      | integer   | not null, indexed, foreign key | //this will be an array of tag ids
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
 * `author_id` references `users`
-* `tag_id` references `tag`
 
 ### `cards`
 | column name | data type | details                        |
@@ -36,7 +34,7 @@
 | updated_at  | datetime  | not null                       |
 
 * `author_id` references `users`
-* `deck_id` references `tag`
+* `deck_id` references `deck`
 
 ### `tags`
 | column name | data type | details               |
@@ -45,3 +43,17 @@
 | name        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+### `post_tags` 
+`post_tags` is a joins table between deck and tag. A deck can have multiple tags.
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| deck_id      | string    | not null, indexed, foreign key |
+| tag_id       | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* `post_id` references `post`
+* `deck_id` references `deck`
