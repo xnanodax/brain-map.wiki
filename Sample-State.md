@@ -45,17 +45,17 @@
   ui: {
     loading: true/false
   },
-  errors: {
-    session: ["Incorrect username/password combination"],
-    deckForm: ["deck body cannot be blank"],
-    cardForm: ["card body cannot be blank"],
-  },
   session: {
     currentUser: {
       id: 1,
       username: "blue_hawk",
       img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
     }
+  },
+  errors: {
+    session: ["Incorrect username/password combination"],
+    deckForm: ["deck body cannot be blank"],
+    cardForm: ["card body cannot be blank"],
   }
 }
 
