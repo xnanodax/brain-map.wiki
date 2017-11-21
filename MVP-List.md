@@ -14,7 +14,6 @@ ____, a BrainScape clone, is a web platform that allows users to study adaptive 
 
 ### 5. Decks
 * Users can create, view (index and show), and edit decks.
-* Users can study from decks and rate their understanding for each card.
 * Adequate styling 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
@@ -31,11 +30,13 @@ ____, a BrainScape clone, is a web platform that allows users to study adaptive 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature.
 
-original a/a list
-* Create/Delete Decks
-* Study Decks
-* Tags/Categories 
-* Search
+### 8. Study Cards
+* Users can study from decks and rate their understanding for each card.
+* Adequate styling 
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature.
+
+others from a/a list:
 * **Bonus** Badges associated with Progress
 * **Bonus** Animation
 * **Bonus** Users following decks
