@@ -46,7 +46,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     deckForm: ["deck body cannot be blank"],
     cardForm: ["card body cannot be blank"],
   },
