@@ -22,16 +22,16 @@
 * `author_id` references `users`
 
 ### `cards`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| keyword     | string    | not null                       |
-| body        | text      | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| deck_id     | integer   | not null, indexed, foreign key |
-| user_rating | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| keyword          | string    | not null                       |
+| body             | text      | not null                       |
+| author_id        | integer   | not null, indexed, foreign key |
+| deck_id          | integer   | not null, indexed, foreign key |
+| learning_score   | integer   | not null                       |
+| created_at       | datetime  | not null                       |
+| updated_at       | datetime  | not null                       |
 
 * `author_id` references `users`
 * `deck_id` references `deck`
@@ -44,7 +44,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-### `post_tags` 
+### `taggings` 
 `post_tags` is a joins table between deck and tag. A deck can have multiple tags.
 
 | column name  | data type | details                        |
