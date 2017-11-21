@@ -31,9 +31,18 @@ See the sample for an example of this.
         * State: `errors.login`
 
 ## Dashboard / Profile
-* `CardIndexContainer` / `ProfileIndexContainer`
-    * `CardIndex` (can be reused!)
-        * `CardIndexItem`
+* `DeckIndexContainer` / `ProfileIndexContainer`
+    * `DeckIndex`
+        * `DeckIndexItem`
+
+## Deck Form
+* `DeckFormContainer`
+    * `DeckForm`
+
+## Deck Show
+* `DeckShowContainer`
+    * `DeckShow`
+
 
 ## Card Form
 * `CardFormContainer`
@@ -43,17 +52,14 @@ See the sample for an example of this.
 * `CardShowContainer`
     * `CardShow`
 
+
+
 ## DeckSearch
 * `DeckSearch`
    * Components
       * `DeckSearchIndexContainer` + `DeckSearchIndex`
+      * Search by deckname or tag name
       * Route: `/#/`
       * State: `ui`
 DeckSearchIndexItem
 State: none (will be made with separate ajax)
-
-## UserSearch
-* `UserSearchIndexContainer`
-    * `UserSearchIndex`
-        * `UserSearchIndexItem`
-
