@@ -6,7 +6,8 @@
         id: 1,
         title: "How to get into a/A",
         author_id: 1,
-        tags_ids: [1, 2]
+        tags_ids: [1],
+        card_ids: [1, 2]
       }
     },
     cards: {
