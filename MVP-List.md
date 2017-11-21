@@ -6,15 +6,15 @@ ____, a BrainScape clone, is a web platform that allows users to study adaptive 
 ### 2. A production README
 ### 3. Hosting on Heroku server
 
-### 4. Cards
-* Users can create, view (index from the deck id and show), and edit cards.
-* Adequate styling
+### 4. Decks
+* Users can create, view (index and show), and edit decks.
+* Adequate styling 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
-### 5. Decks
-* Users can create, view (index and show), and edit decks.
-* Adequate styling 
+### 5. Study Decks
+* Users can study from decks and rate their understanding for each card.
+* Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
@@ -30,13 +30,8 @@ ____, a BrainScape clone, is a web platform that allows users to study adaptive 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature.
 
-### 8. Study Cards
-* Users can study from decks and rate their understanding for each card.
-* Adequate styling 
-* Smooth, bug-free navigation
-* Seeded with info to demonstrate this feature.
-
 others from a/a list:
 * **Bonus** Badges associated with Progress
 * **Bonus** Animation
 * **Bonus** Users following decks
+* Users can create, view (index from the deck id and show), and edit cards.
