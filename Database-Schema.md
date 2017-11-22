@@ -16,7 +16,7 @@
 | id           | integer   | not null, primary key          |
 | title        | string    | not null, indexed              |
 | author_id    | integer   | not null, indexed, foreign key |
-| mastery_percentage    | integer   | not null |
+| mastery_percentage    | integer   | default: 0 |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
