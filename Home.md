@@ -2,7 +2,7 @@ Welcome to the fullStack_brainScape wiki!
 
 #brainScape Proposal 
 
-brainScape Heroku () link doesn't work yet.
+brainScape Heroku (https://brainmap1.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
