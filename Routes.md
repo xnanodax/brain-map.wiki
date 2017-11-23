@@ -5,6 +5,7 @@
 * `/welcome` - welcome homepage
 * `/users/:userId` - user profile
 * `/:deckId/new` - create a deck
+* `/:deckId/edit` - update a deck
 * `/:deckId/:cardId/new` - create a card that belongs to a deck
 * `/:deckId/:cardId` - card show
 * `/:deckId/:cardId/edit` - update a card
