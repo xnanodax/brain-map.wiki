@@ -30,7 +30,7 @@
 | body             | text      | not null                       |
 | author_id        | integer   | not null, indexed, foreign key |
 | deck_id          | integer   | not null, indexed, foreign key |
-| learning_score   | integer   | not null                       |
+| learning_score   | integer   | default: 0                       |
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
@@ -41,7 +41,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| name        | string    | not null, indexed              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
