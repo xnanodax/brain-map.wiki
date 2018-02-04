@@ -2,13 +2,11 @@
 
 * `/login`
 * `/signup`
-* `/welcome` - welcome homepage
+* `/deck` - welcome homepage
 * `/users/:userId` - user profile
 * `/:deckId/new` - create a deck
-* `/:deckId/edit` - update a deck
-* `/:deckId/:cardId/new` - create a card that belongs to a deck
-* `/:deckId/:cardId` - card show
-* `/:deckId/:cardId/edit` - update a card
+* `/deck/view/:deckId` - view/update a deck and view/update cards within a deck
+* `/study/:deckId` - study a deck
 
 
 ## API Endpoints
