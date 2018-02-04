@@ -1,6 +1,6 @@
 Welcome to the BrainMap's wiki page!
 
-brainScape [Live Demo](https://brainmap1.herokuapp.com/)
+[BrainMap](https://brainmap1.herokuapp.com/), a BrainScape clone, is a web platform that allows users to study adaptive flashcards from either pre-made or self-made card decks.
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
