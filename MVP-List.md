@@ -1,6 +1,5 @@
-Minimum Viable Product
+**BrainMap**, a BrainScape clone, is a web platform that allows users to study adaptive flashcards from either pre-made or self-made card decks.
 
-____, a BrainScape clone, is a web platform that allows users to study adaptive flashcards from either pre-made or self-made card decks.
 
 ### 1. New Account creation, login, and guest/demo login
 ### 2. A production README
