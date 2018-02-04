@@ -10,6 +10,7 @@
 * Seeded with info to demonstrate this feature
 
 ### 2. A production README (0.5 days)
+
 ### 3. Hosting on Heroku server (0.5 days)
 
 ### 4. Decks/Cards (2 days)
@@ -24,7 +25,7 @@
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
-### 6. Tags(2 days)
+### 6. Tags (2 days)
 * Users can add category tags to their decks.
 * Adequate styling 
 * Smooth, bug-free navigation
