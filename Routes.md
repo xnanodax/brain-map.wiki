@@ -42,3 +42,6 @@
 
 * `POST /api/tag` - add a tag
 * `DELETE /api/tag` - delete a tag
+
+## HTML
+* `GET` / `StaticPagesController#root`
