@@ -3,11 +3,12 @@
 * `/login`
 * `/signup`
 * `/deck` - welcome homepage
-* `/users/:userId` - user profile
-* `/:deckId/new` - create a deck
+* `/:deck/new` - create a deck
 * `/deck/view/:deckId` - view/update a deck and view/update cards within a deck
 * `/study/:deckId` - study a deck
 * `/search` - search a deck to study
+
+* bonus: `/users/:userId` - user profile
 
 ## API Endpoints
 
