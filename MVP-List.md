@@ -5,8 +5,8 @@
 ### 2. A production README (0.5 days)
 ### 3. Hosting on Heroku server (0.5 days)
 
-### 4. Decks (2 days)
-* Users can create, view (index and show), and edit decks.
+### 4. Decks/Cards (2 days)
+* Users can create, view (index and show), and edit decks and cards.
 * Adequate styling 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
