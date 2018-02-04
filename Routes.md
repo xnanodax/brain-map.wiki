@@ -17,8 +17,8 @@
 * `POST /api/users` - sign up
 
 ### session
-* `POST` /api/session - login
-* `DELETE` /api/session - logout
+* `POST` `/api/session` - login
+* `DELETE` `/api/session` - logout
 
 ### decks
 
