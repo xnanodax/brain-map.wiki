@@ -7,7 +7,7 @@
 * `/:deckId/new` - create a deck
 * `/deck/view/:deckId` - view/update a deck and view/update cards within a deck
 * `/study/:deckId` - study a deck
-
+* `/search` - search a deck to study
 
 ## API Endpoints
 
@@ -22,19 +22,23 @@
 
 ### decks
 
-* `GET /api/deck` - returns relevant deck (filtered by data/params)
-* `GET /api/deck/:deckId` - returns deck
+* `GET /api/deck` - returns index of decks (filtered by data/params)
+* `GET /api/deck/:id` - returns deck
 * `POST /api/deck` - creates a deck
-* `PATCH /api/deck/:deckId` - edit a deck
-* `DELETE /api/deck/:deckId` - remove a deck
+* `PATCH /api/deck/:id` - edit a deck
+* `DELETE /api/deck/:id` - remove a deck
 
 ### cards
 
-* `GET /api/card` - returns relevant card (filtered by data/params)
-* `GET /api/card/:cardId` - returns card
-* `POST /api/card` - creates a card
-* `PATCH /api/card/:cardId` - edit a card
-* `DELETE /api/card/:cardId` - remove a card
+* `GET /api/decks/:deck_id/cards` - returns index cards of a deck (filtered by data/params)
+* `POST /api/decks/:deck_id/cards` - creates a card
+* `GET /api/card/:id` - return a card
+* `PATCH /api/card/:id` - edit a card
+* `DELETE /api/card/:id` - delete a card
+
+### study
+* `GET` `/api/studyscore/fetch` - returns a study score of a card
+* `PATCH` `/api/studyscore/update_by_card` - updating the study score of a card
 
 ### tags
 
