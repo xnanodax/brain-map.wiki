@@ -1,8 +1,7 @@
-Welcome to the fullStack_brainScape wiki!
+Welcome to the BrainMap's wiki page!
 
 #brainScape Proposal 
-
-brainScape Heroku (https://brainmap1.herokuapp.com/)
+brainScape (Live Demo)[https://brainmap1.herokuapp.com/]
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
