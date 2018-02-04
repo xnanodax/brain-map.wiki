@@ -1,29 +1,29 @@
 **BrainMap**, a BrainScape clone, is a web platform that allows users to study adaptive flashcards from either pre-made or self-made card decks.
 
 
-### 1. New Account creation, login, and guest/demo login
-### 2. A production README
-### 3. Hosting on Heroku server
+### 1. New Account creation, login, and guest/demo login (1 day)
+### 2. A production README (0.5 days)
+### 3. Hosting on Heroku server (0.5 days)
 
-### 4. Decks
+### 4. Decks (2 days)
 * Users can create, view (index and show), and edit decks.
 * Adequate styling 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
-### 5. Study Decks
+### 5. Study Decks (2 days)
 * Users can study from decks and rate their understanding for each card.
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
-### 6. Tags
+### 6. Tags(2 days)
 * Users can add category tags to their decks.
 * Adequate styling 
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
 
-### 7. Search Decks
+### 7. Search Decks (1 day)
 * Users search for other decks through title or tag to add to their deck list.
 * Adequate styling 
 * Smooth, bug-free navigation
@@ -31,6 +31,4 @@
 
 others from a/a list:
 * **Bonus** Badges associated with Progress
-* **Bonus** Animation
 * **Bonus** Users following decks
-* Users can create, view (index from the deck id and show), and edit cards.
