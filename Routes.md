@@ -14,11 +14,13 @@
 ### users
 
 * `GET /api/users` - returns the user information for the User Search feature
-* `POST /api/users` - sign up
+* `POST /api/users` - sign up a user
 
 ### session
-* `POST` `/api/session` - login
-* `DELETE` `/api/session` - logout
+* `POST` `/api/session` - login a user
+* `DELETE` `/api/session` - logout a user
+* `GET` `/api/users/recent_decks` - returns the last 5 decks the user has studied
+* `GET` `/api/users/popular_decks` - returns the most popular decks the user has created
 
 ### decks
 
